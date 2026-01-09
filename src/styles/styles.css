@@ -1,0 +1,135 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+}
+
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.app h1 {
+  margin-bottom: 20px;
+  color: #e3350d;
+}
+
+.pokemon-list {
+  display: flex;
+  gap: 20px;
+  min-height: 70vh;
+}
+
+.list {
+  width: 250px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.pokemon-item {
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  background: #f1f3f5;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: all 0.2s ease;
+}
+
+.pokemon-item:hover {
+  background: #e0e7ff;
+  transform: translateX(4px);
+}
+
+.pokemon-card {
+  flex: 1;
+  padding: 20px;
+  max-width: 300px;
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.pokemon-card h2 {
+  text-transform: capitalize;
+}
+
+.pokemon-card img {
+  width: 140px;
+  height: 140px;
+  margin: 10px 0;
+}
+
+/* Scrollbar de la lista */
+.list::-webkit-scrollbar {
+  width: 6px;
+}
+.list::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 4px;
+}
+
+/* Barra de búsqueda */
+.search-bar {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 18px;
+  margin: 0 auto 28px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  outline: none;
+  background-color: #f9fafb;
+  transition: all 0.25s ease;
+}
+.search-bar:hover {
+  border-color: #c7d2fe;
+}
+.search-bar:focus {
+  border-color: #6366f1;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+.search-bar::placeholder {
+  color: #9ca3af;
+}
+
+/* Loader y error */
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+.spinner {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #6366f1;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+.error {
+  color: #b91c1c;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 40px auto;
+}
